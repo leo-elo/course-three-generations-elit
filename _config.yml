@@ -1,7 +1,7 @@
 title: "Three Generations of Electronic Literature"
 description: "English 3300: Spring 2019"
-baseurl: "/course-three-generations-elit"
-url: "https://leo-elo.github.io"
+baseurl: "/courses/course-three-generations-elit"
+url: "https://leonardoflores.net"
 
 markdown: kramdown
 permalink: /:slug/
